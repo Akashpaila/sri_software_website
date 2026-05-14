@@ -3,7 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Content from './components/Content';
 import Projects from './components/Projects';
-import Leadership from './components/Leadership';
+// import Leadership from './components/Leadership';
 import Mentors from './components/Mentors';
 import HRPortal from './components/HRPortal';
 import Contact from './components/Contact';
