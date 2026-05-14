@@ -52,7 +52,7 @@ function App() {
       <Hero />
       <Content />
       <Projects />
-      <Leadership />
+      {/* <Leadership /> */}
       <Mentors />
       <HRPortal />
       <Contact onRegisterClick={() => setIsRegistrationOpen(true)} />
